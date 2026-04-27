@@ -38,7 +38,7 @@ All five signals are fused with a weighted heuristic model to produce a single *
 
 ## 👨‍💻 Author
 
-**Omendra** — Lead Developer
+**Omendra $ Ankit ** — Lead Developer
 
 ---
 
